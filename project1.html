@@ -4,46 +4,234 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
-    <link rel="stylesheet" href="project1.css">
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.9.0/fonts/remixicon.css"
+  rel="stylesheet"
+/>"
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
-    <div class="MB">
-        <div class="header">
-            <h3>Learn</h3>
-            <ul>
-                <li><a href="#">Services</a></li>
-                 <li><a href="#">Projects</a></li>
-                  <li><a href="#">About</a></li>
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="nav-logo">Marina<span>Front End Developer</span></a>
+            <ul class="nav-Links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
             </ul>
-            <button>Contact</button>
         </div>
-        <div class="main">
-            <h1>Main</h1>
-            <p>This is the main content area .</p>
+    </nav>
+    <section id="home" class="hero">
+       <div class="hero-content">
+           <p class="hero-greeting">Hello, I'm Marina!</p>
+           <h1 class="hero-name">Marina Bishoy</h1>
+           <h2 class="hero-title">Front End Developer</h2>
+           <p class="hero-description">I build modern, responsive websites and applications.</p>
+           <div class="hero-buttons">
+               <a href="#projects" class="btn btn-primary">View My Work</a>
+               <a href="#contact" class="btn btn-secondary">Contact Me</a>
         </div>
-        <div class="sidebar">
-            <h1>Sidebar</h1>
-            <p>This is the sidebar content.</p>
         </div>
-        <div class="team1">
-            <h1>Team 1</h1>
-            <p>This is the content for Team 1.</p>
+    </section>
+    <section id="about" class="about">
+        <h2 class="section-title">About Me</h2>
+        <div class="section-container">
+            <div class="about-grid">
+                <div>
+                     <img src="M.png" class="about-image" alt="Marina">
+                </div>
+                <div class="about-text">
+                     <p> Front-End Developer with a passion for building responsive, user-friendly web experiences.</p>
+                     <p> Interactive web applications using HTML, CSS, and JavaScript, Bootstrap, Tailwind CSS.</p>
+                    <div class="stats">
+                      <div class="stat">
+                        <span class="stat-number">20+</span>
+                        <span class="stat-label">Projects</span>
+                      </div>
+                        <div class="stat">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Clients</span>
+                      </div>
+                      <div class="stat">
+                        <span class="stat-number">2+</span>
+                        <span class="stat-label">Years</span>
+                     </div>
+                     </div>
+                </div>
+            </div>
         </div>
-        <div class="team2">
-            <h1>Team 2</h1>
-            <p>This is the content for Team 2.</p>
-        </div>
-        <div class="team3">
-            <h1>Team 3</h1>
-            <p>This is the content for Team 3.</p>
-        </div>
-        <div class="footer">
-            <h1>Footer</h1>
-            <p>This is the footer content.</p>
-        </div>
-    </div>
+    </section>
 
-        
-    
+    <section id="skills"class="skills">
+        <div class="section-container">
+            <h2 class="section-title">My Skills</h2>
+
+            <div class="skills-grid">
+                
+            <div class="skill-card">
+                <div class="skill-icon"><i class="ri-html5-fill"></i></div>
+                <h3>HTML5</h3>
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width: 90%;"></div>
+                </div>
+                <span class="skill-percent">90%</span>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon"><i class="ri-css3-fill"></i>></div>
+                <h3>CSS3</h3>
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width: 85%;"></div>
+                </div>
+                <span class="skill-percent">85%</span>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon"><i class="ri-javascript-fill"></i></div>
+                <h3>JavaScript</h3>
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width: 75%;"></div>
+                </div>
+                <span class="skill-percent">75%</span>
+            </div>
+
+            <div class="skill-card">
+                <div class="skill-icon"><i class="ri-mac-fill"></i></div>
+                <h3>Responsive</h3>
+                <div class="skill-bar">
+                    <div class="skill-fill" style="width: 80%;"></div>
+                </div>
+                <span class="skill-percent">80%</span>
+            </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects">
+        <div class="section-container">
+            <h2 class="section-title">My Projects</h2>
+           
+            <div class="projects-grid">
+                <div class="project-card">
+
+                    <div class="project-image">
+                        <div class="project-placeholder">🙂‍↕️</div>
+                    </div>
+
+                    <div class="project-info">
+                        <h3>ECommerce Website</h3>
+                        <p> Full responsive online store with a virtual cart</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+                         <a href="#" class="btn btn-secondary btn-sm">Github</a>
+                    </div>
+                </div>
+
+                 <div class="project-card">
+
+                    <div class="project-image">
+                        <div class="project-placeholder">😵‍💫</div>
+                    </div>
+
+                    <div class="project-info">
+                        <h3>ECommerce Website</h3>
+                        <p> Full responsive online store with a virtual cart</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+                         <a href="#" class="btn btn-secondary btn-sm">Github</a>
+                    </div>
+                </div>
+
+                 <div class="project-card">
+
+                    <div class="project-image">
+                        <div class="project-placeholder">👻</div>
+                    </div>
+
+                    <div class="project-info">
+                        <h3>ECommerce Website</h3>
+                        <p> Full responsive online store with a virtual cart</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                    </div>
+                    
+                    <div class="project-links">
+                        <a href="#" class="btn btn-primary btn-sm">Live Demo</a>
+                         <a href="#" class="btn btn-secondary btn-sm">Github</a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <section id="contact" class="contact">
+        <div class="section-container">
+            <h2 class="section-title">Get In Touch</h2>
+            <div class="contact-wrapper">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon"><i class="ri-mail-fill"></i></span>
+                        <div>
+                            <h4>Email</h4>
+                            <p>marinabishoy1510@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <span class="contact-icon"><i class="ri-map-pin-line"></i></span>
+                        <div>
+                            <h4>Location</h4>
+                            <p>Cairo,Egypt</p>
+                        </div>
+                    </div>
+                       <div class="contact-item">
+                        <span class="contact-icon"><i class="ri-phone-fill"></i></span>
+                        <div>
+                            <h4>Phone</h4>
+                            <p>01554767990</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form">
+                    <input type="text" placeholder="Your Name" required>
+                     <input type="text" placeholder="Your Email" required>
+                    <textarea placeholder="Your Messege" rows="5" required></textarea>
+                    <button type="submit" class="btn btn-primary">Send Massege</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="section-container">
+            <div class="footer-content">
+                <p class="footer-logo">Marina<span>.dev</span></p>
+                <div class="social-links">
+                    <a href="#">Github</a>
+                    <a href="#">LInkedIn</a>
+                    <a href="#">Facebook</a>
+                </div>
+                <p class="copyright">&copy:2026 Marina Bishoy , All rights Reversed</p>
+            </div>
+        </div>
+    </footer>
 </body>
 </html>
