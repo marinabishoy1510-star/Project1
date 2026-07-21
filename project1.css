@@ -1,0 +1,79 @@
+.MB{
+    background-color:#ffffff;
+    display:grid;
+    grid-template-areas: "header header header header header header" 
+    "main main main main sidebar sidebar"
+    "team1 team1 team2 team2 team3 team3 "
+    "footer footer footer footer footer footer";
+    gap: 5px;
+   
+
+
+}
+.header{
+    background-color:rgb(0, 0, 0);
+    grid-area: header ;
+    color: rgb(222, 228, 226);
+    display:flex;
+    justify-content: space-between;
+    padding: 0 30px;
+    align-items: center;
+    
+}
+.header ul{
+    display: flex;
+    justify-content: space-evenly;
+    font: bold;
+}
+.header ul li{
+    margin-left: 30px;
+    list-style: none ;
+}
+.header ul li a{
+    color: #ffffff;
+    text-decoration: none;
+    font: 1em sans-serif;;
+}
+.header button{
+    background-color: rgb(40, 12, 151);
+    color:white;
+    border-radius: 30px;
+    padding: 8px 20px;
+    border:none;
+    cursor: pointer;
+}
+.main{
+    background-color:rgb(152, 227, 205);
+  grid-area:main;
+  color: rgb(0, 75, 45);
+}
+.main p{
+  color:black;
+  background-color:rgb(152, 227, 205);
+}
+.sidebar{
+    background-color:rgb(246, 175, 177);
+   color: darkred;
+   grid-area: sidebar;
+}
+.team1{
+    background-color:rgb(180, 209, 253);
+    color: rgb(2, 69, 124);
+    grid-area: team1;
+   
+}
+.team2{
+    background-color:rgb(200, 162, 231);
+    color: rgb(74, 18, 127);
+    grid-area: team2;
+}
+.team3{
+    background-color:rgb(139, 225, 171);
+   grid-area:team3;
+    color: darkgreen;
+}
+.footer{
+    background-color:rgb(255, 186, 247);
+   grid-area: footer;
+   color: indigo;
+}
